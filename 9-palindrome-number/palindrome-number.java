@@ -10,12 +10,7 @@ class Solution {
         rever=rever*10+digit;
         num=num/10;
     }
-    if(rever==n){
-        return true;
-    }
-    else{
-        return false;
-    }
+    return rever==n;
 
     }
 }
